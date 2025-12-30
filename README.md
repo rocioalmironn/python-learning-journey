@@ -6,7 +6,7 @@ It is part of my training within the **Data Analyst** certification at **Digital
 
 ---
 
-## 🎯 Repository Goals
+##  Goals
 
 - Build a strong foundation in **Python programming**
 - Develop computational and algorithmic thinking
@@ -16,7 +16,7 @@ It is part of my training within the **Data Analyst** certification at **Digital
 
 ---
 
-## 📚 Topics Covered
+## Topics Covered
 
 This repository includes practice and examples related to:
 
@@ -31,26 +31,23 @@ This repository includes practice and examples related to:
 
 ---
 
-## 🧩 Approach
+## Approach
 
 This is a **learning-oriented repository**.  
 The code reflects an iterative learning process and may include simple, exploratory or refactored solutions as concepts are reinforced.
 
 ---
 
-## 🛠️ Tools & Technologies
+## Tools & Technologies
 
 - Python 3
 - Visual Studio Code
 
 ---
 
-## 🚀 Project Status
+##  Project Status
+In progress — continuous learning and improvement.
 
-📌 In progress — continuous learning and improvement.
 
----
 
-## ✨ Note
 
-This repository represents my Python learning journey and will evolve as I progress through the Data Analyst program and expand into more advanced topics.
